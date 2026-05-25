@@ -131,6 +131,16 @@ On your iPhone:
   - `command`: `sdm.devices.commands.ThermostatMode.SetMode`
   - `params` (Dictionary): `mode` = `COOL` (or `HEAT`)
 
+
+** Action 3b - Turn off ECO mode
+- Duplicate shortcut from step 3
+- URL: `https://smartdevicemanagement.googleapis.com/v1/enterprises/YOUR_PROJECT_ID/devices/YOUR_DEVICE_ID:executeCommand`
+- Method: POST
+- Header: `Authorization` = `Bearer ` + access_token variable
+- Request Body: JSON
+  - `command`: `sdm.devices.commands.ThermostatEco.SetMode`
+  - `params` (Dictionary): `mode` = `OFF`
+
 **Action 4 (optional) — Notification:**
 - Add "Show Notification" with a confirmation message
 
